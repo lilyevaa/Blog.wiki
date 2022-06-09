@@ -11,12 +11,12 @@ If you have to do a lot of downloading and file transfer tasks daily, you should
 ## Explaining the different methods to recover corrupted files on Windows
 Because Windows and other apps recognise that apps and PCs can fail at any time, there are several methods for restoring corrupted files. Let's have a glimpse at the various methods for recovering corrupted data:-
 
-**Method 1:- Copy the file via the original source **
+Method 1:- Copy the file via the original source 
 The smartest way to get the corrupt files back is simply copying them from their original source. Unfortunately, most of the files not available on your system can be easily acquired from an external source and can also be obtained. 
 
 For example, if the corrupt file you are presently using is a setup file for a tool you want to install, move to the tool's website. Then, download the setup file once again. If you get the file in the mp4 format that has become corrupt, you can ask your friend for the file again. 
 
-**Method 2:- Do Changes in your file format:- **
+Method 2:- Do Changes in your file format:-
 If you are unable to open a Word document, it can be converted to a PDF. If your corrupted file is a PNG image, converting it to JPG may aid in its recovery. There are several ways to change the file format. For example, if you google "convert (file format) to (a different file format)," you'll usually get a list of web-based programmes that can convert the file format online. Some file types can also be converted using tools that are already installed on your computer, as soon as the file can be opened. When a Word document becomes corrupt, some text may be missing, but the document will still open.
 
 ### Ending Note!!
